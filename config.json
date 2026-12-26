@@ -46,7 +46,7 @@
 
   "docFooter": { "prev": true, "next": true },
   "editLink": { "enabled": true, "text": "", "pattern": "" },
-  "lastUpdated": true,
+  "lastUpdated": false,
 
   "footer": {
     "show": true,
