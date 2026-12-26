@@ -10,6 +10,10 @@ by [**Jitaimei Studio**](https://www.jitaimei.top)
 
 </div>
 
+## Read Now
+
+[docs.jitaimei.top](https://docs.jitaimei.top)
+
 ## About
 
 Official documentation for Jitaimei Studio, including LynkAuth, LynkDoc, etc.
