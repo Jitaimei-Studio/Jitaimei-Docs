@@ -1,0 +1,112 @@
+{
+  "title": "Jitaimei Docs",
+  "titleTemplate": ":title | Jitaimei Docs",
+  "description": "A lightweight static documentation site builder that turns Markdown into a VitePress-style site with a single command.",
+  "lang": "en-US",
+
+  "srcDir": "docs",
+  "outDir": "dist",
+  "srcExclude": ["README.md"],
+
+  "appearance": "auto",
+  "navSuffixHtml": false,
+  "copyMarkdown": true,
+  "minify": true,
+
+  "head": {
+    "favicon": "/logo.png",
+    "custom": [
+      "<meta name=\"keywords\" content=\"documentation\">",
+      "<meta name=\"author\" content=\"Jitaimei Studio\">",
+      "<script src=\"https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js\" defer></script>"
+    ]
+  },
+
+  "theme": {
+    "brand": "#3451b2",
+    "brandDark": "#a8b1ff",
+    "logo": "/logo.png",
+    "logoDark": "",
+    "logoText": "Jitaimei Docs",
+    "fontFamily": "",
+    "codeLineNumbers": true
+  },
+
+  "nav": [
+    { "text": "Links", "items": [
+        { "text": "Jitaimei Studio", "link": "https://www.jitaimei.top" },
+        { "text": "LynkDoc", "link": "https://github.com/Jitaimei-Studio/LynkDoc" }
+    ] }
+  ],
+
+  "sidebar": "auto",
+  "sidebarScope": "all",
+  "aside": true,
+  "outline": { "level": [2, 3], "label": "" },
+
+  "docFooter": { "prev": true, "next": true },
+  "editLink": { "enabled": true, "text": "", "pattern": "" },
+  "lastUpdated": true,
+
+  "footer": {
+    "show": true,
+    "message": "Powered by LynkDoc",
+    "copyright": "© 2026 Jitaimei Studio. All rights reserved."
+  },
+
+  "search": { "enabled": true, "placeholder": "" },
+
+  "github": {
+    "enabled": true,
+    "repo": "Jitaimei-Studio/Jitaimei-Docs",
+    "branch": "main",
+    "navButton": true
+  },
+
+  "i18n": {
+    "enabled": true,
+    "defaultLocale": "en",
+    "locales": {
+      "en": {
+        "label": "English",
+        "lang": "en-US",
+        "title": "Jitaimei Docs",
+        "nav": [
+          { "text": "Links", "items": [
+            { "text": "Jitaimei Studio", "link": "https://www.jitaimei.top" },
+            { "text": "LynkDoc", "link": "https://github.com/Jitaimei-Studio/LynkDoc" }
+          ] }
+        ],
+        "footer": {
+          "show": true,
+          "message": "Powered by LynkDoc",
+          "copyright": "© 2026 Jitaimei Studio. All rights reserved."
+        }
+      },
+      "zh-cn": {
+        "label": "简体中文",
+        "lang": "zh-CN",
+        "title": "Jitaimei Docs",
+        "nav": [
+          { "text": "链接", "items": [
+            { "text": "工作室官网", "link": "https://www.jitaimei.top" },
+            { "text": "LynkDoc", "link": "https://github.com/Jitaimei-Studio/LynkDoc" }
+          ] }
+        ],
+        "footer": {
+          "show": true,
+          "message": "Powered by LynkDoc",
+          "copyright": "© 2026 Jitaimei Studio. All rights reserved."
+        }
+      }
+    }
+  },
+
+  "markdown": {
+    "emoji": true,
+    "externalLinksNewTab": true,
+    "lineNumbers": false
+  },
+
+  "ui": {}
+}

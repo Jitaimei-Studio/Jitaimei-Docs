@@ -1,0 +1,9 @@
+User-agent: Claude
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
+Crawl-delay: 1
