@@ -79,8 +79,8 @@
         ],
         "footer": {
           "show": true,
-          "message": "Powered by LynkDoc",
-          "copyright": "© 2026 Jitaimei Studio. All rights reserved."
+          "message": "Open Source under CC-BY-SA-4.0 License",
+          "copyright": "© 2025-2026 Jitaimei Studio"
         }
       },
       "zh-cn": {
@@ -95,8 +95,8 @@
         ],
         "footer": {
           "show": true,
-          "message": "Powered by LynkDoc",
-          "copyright": "© 2026 Jitaimei Studio. All rights reserved."
+          "message": "基于 CC-BY-SA-4.0 协议开源",
+          "copyright": "© 2025-2026 Jitaimei Studio"
         }
       }
     }
